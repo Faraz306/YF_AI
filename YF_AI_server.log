@@ -1,0 +1,10 @@
+2026-12-10 20:15:38.532 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-10 20:15:39.886 Uvicorn server started on 127.0.0.1:55366
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:55366
+
+2026-12-10 20:15:56.271 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
