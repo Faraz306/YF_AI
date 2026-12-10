@@ -1,2 +1,0 @@
-{"role": "user", "text": "Hi brooo", "timestamp": "2026-12-10T20:44:53"}
-{"role": "assistant", "text": "Hey there! How's it going? What can I help you with today?", "timestamp": "2026-12-10T20:44:55"}

@@ -30,3 +30,13 @@
 2026-12-10 20:44:59.454 Please replace `st.components.v1.html` with `st.iframe`.
 
 `st.components.v1.html` will be removed after 2026-06-01.
+2026-12-10 22:01:31.881 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-10 22:01:33.174 Uvicorn server started on 127.0.0.1:57186
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:57186
+
+2026-12-10 22:01:45.561 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
